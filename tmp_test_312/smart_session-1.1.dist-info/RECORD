@@ -1,0 +1,14 @@
+smart_session-1.1.dist-info/INSTALLER,sha256=zuuue4knoyJ-UwPPXg8fezS7VCrXJQrAP7zeNuwvFQg,4
+smart_session-1.1.dist-info/METADATA,sha256=f3lazwRCBvU081RC4J527jFzIUdc80egZbAP1KWPNig,3245
+smart_session-1.1.dist-info/RECORD,,
+smart_session-1.1.dist-info/REQUESTED,sha256=47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU,0
+smart_session-1.1.dist-info/WHEEL,sha256=FR5xKntbafkq7YZvKo6-anIifQH7qrsWbZmspXWOIms,100
+smart_session-1.1.dist-info/direct_url.json,sha256=_uHgkyt9EfA9_pevTsxc4aOr131QLxER9pZP3xtmkWg,292
+smart_session-1.1.dist-info/licenses/LICENSE,sha256=nUzox6rFYx3_8HZRUUAfjCcADL_8A_cnT3ybwZiiVmE,1083
+smart_session-1.1.dist-info/top_level.txt,sha256=T1Y6M-wjVRylJ5DqE_uMoHaEzE4spbJjSY31CQOkQVA,14
+smart_session/__init__.py,sha256=rFbEaAhQ4Vhxx1nIpfK9kJS5Fbe0KdO67uWQ1lg-utk,1498
+smart_session/__pycache__/__init__.cpython-312.pyc,,
+smart_session/__pycache__/_docs.cpython-312.pyc,,
+smart_session/_core.pyd,sha256=dX5ul6DEUjGp-DPJLwGH4HoJo9--LCh_PAyV2wq94Hk,75776
+smart_session/_docs.py,sha256=SsEIYYGAhfgwEr4WgBSLmdzygBXiYNM_ePtz0PIrTuo,13698
+smart_session/session.pyd,sha256=eCaak07l5eWhiL7MKqFxoRJjpFnAL1WB1xlKEUzcB9g,100864
